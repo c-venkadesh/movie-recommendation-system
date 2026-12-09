@@ -1,0 +1,39 @@
+movie_id,title,genres,release_year,director,overview
+1,  Inception  ,Sci-Fi Action Thriller,2010,Christopher Nolan,A skilled thief enters dreams to steal secrets and plant an idea in a target mind.
+2,Interstellar,Sci-Fi Adventure Drama,2014,Christopher Nolan,Explorers travel through a wormhole in space to save humanity from a dying Earth.
+3,The Dark Knight,Action Crime Drama,2008,Christopher Nolan,Batman faces the chaotic Joker who threatens to plunge Gotham City into anarchy.
+4,The Matrix,Sci-Fi Action,1999,Lana Wachowski,A computer hacker learns reality is a simulation and joins a rebellion against machines.
+5,Avengers: Endgame,Action Adventure Sci-Fi,2019,Anthony Russo,Surviving heroes assemble for a final mission to reverse a cosmic catastrophe.
+6,Iron Man,Action Adventure Sci-Fi,2008,Jon Favreau,A billionaire engineer builds a powered armor suit to escape captivity and fight evil.
+7,Titanic,Romance Drama,1997,James Cameron,Two passengers from different social classes fall in love aboard the doomed ship.
+8,The Notebook,Romance Drama,2004,Nick Cassavetes,A poor young man and a rich young woman fall in love despite class differences.
+9,La La Land,Romance Drama Musical,2016,Damien Chazelle,A jazz pianist and an aspiring actress pursue their dreams and love in Los Angeles.
+10,Toy Story,Animation Comedy Family,1995,John Lasseter,A cowboy doll feels threatened when a new spaceman action figure arrives in the room.
+11,Finding Nemo,Animation Adventure Family,2003,Andrew Stanton,A timid clownfish crosses the ocean to rescue his captured son.
+12,Inside Out,Animation Comedy Drama,2015,Pete Docter,Personified emotions guide a young girl through a difficult move to a new city.
+13,Coco,Animation Family Music,2017,Lee Unkrich,A young boy journeys to the Land of the Dead to uncover his family musical history.
+14,3 Idiots,Comedy Drama,2009,Rajkumar Hirani,Two friends search for their missing college buddy who inspired them to think differently.
+15,Dangal,Drama Sport Biography,2016,Nitesh Tiwari,A former wrestler trains his daughters to become world-class champions.
+16,Parasite,Thriller Drama Comedy,2019,Bong Joon-ho,A poor family schemes to become employed by a wealthy household with dark consequences.
+17,Joker,Crime Drama Thriller,2019,Todd Phillips,A struggling comedian descends into madness and inspires a violent rebellion in Gotham.
+18,The Shawshank Redemption,Drama Crime,1994,Frank Darabont,Two imprisoned men bond over decades and find hope through acts of decency.
+19,The Godfather,Crime Drama,1972,Francis Ford Coppola,The aging patriarch of a crime dynasty transfers control to his reluctant son.
+20,Pulp Fiction,Crime Drama,1994,Quentin Tarantino,Interwoven stories of criminals and hitmen unfold with dark humor in Los Angeles.
+21,Forrest Gump,Drama Romance,1994,Robert Zemeckis,A kind-hearted man witnesses and influences major historical events over decades.
+22,Gladiator,Action Adventure Drama,2000,Ridley Scott,A betrayed Roman general seeks vengeance against the corrupt emperor who murdered his family.
+23,Shutter Island,Mystery Thriller,2010,Martin Scorsese,A U.S. Marshal investigates a disappearance at a psychiatric facility on an isolated island.
+24,Gone Girl,Mystery Thriller Drama,2014,David Fincher,A husband becomes the prime suspect when his wife suddenly vanishes on their anniversary.
+25,Get Out,Horror Mystery Thriller,2017,Jordan Peele,A young man uncovers a disturbing secret when he visits his girlfriend family estate.
+26,Spider-Man: Into the Spider-Verse,Animation Action Adventure,2018,Bob Persichetti,Teenager Miles Morales becomes Spider-Man and teams up with heroes from other dimensions.
+27,Dune,Sci-Fi Adventure Drama,2021,Denis Villeneuve,A noble family fights for control of a desert planet holding the most valuable resource.
+28,Arrival,Sci-Fi Drama Mystery,2016,Denis Villeneuve,A linguist works to communicate with extraterrestrial visitors before global conflict erupts.
+29,The Hangover,Comedy,2009,Todd Phillips,Three friends wake up after a bachelor party in Las Vegas with no memory of the night.
+30,Superbad,Comedy,2007,Greg Mottola,Two high school friends try to enjoy one last wild party before leaving for college.
+31,Spirited Away,Animation Adventure Fantasy,2001,Hayao Miyazaki,A young girl enters a magical spirit world and must save her transformed parents.
+32,Vikram,Action Thriller Crime,2022,Lokesh Kanagaraj,A special agent investigates masked vigilante killings linked to a massive drug syndicate.
+33,Baahubali: The Beginning,Action Adventure Drama,2015,S. S. Rajamouli,A young man discovers his royal heritage and fights to liberate an ancient kingdom.
+34,RRR,Action Drama History,2022,S. S. Rajamouli,Two legendary revolutionaries form a friendship and fight against colonial rule in India.
+35,Drishyam,Crime Drama Thriller,2013,Jeethu Joseph,A devoted father uses clever tricks to protect his family after an unexpected crime.
+35,Drishyam,Crime Drama Thriller,2013,Jeethu Joseph,A devoted father uses clever tricks to protect his family after an unexpected crime.
+36,,Comedy,2020,Unknown Director,Missing title row to demonstrate SQL cleaning.
+37,Incomplete Movie,,2021,Unknown Director,
